@@ -1,0 +1,31 @@
+{
+  "name": "defender-game",
+  "version": "1.0.0",
+  "description": "Browser based game",
+  "keywords": [
+    "game"
+  ],
+  "homepage": "https://github.com/yashchykmaksim-bit/repo-repopo#readme",
+  "bugs": {
+    "url": "https://github.com/yashchykmaksim-bit/repo-repopo/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/yashchykmaksim-bit/repo-repopo.git"
+  },
+  "license": "ISC",
+  "author": "yaschyk.maksim",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "build": "babel src -d dist"
+  },
+  "devDependencies": {
+    "@babel/cli": "^7.29.7",
+    "@babel/core": "^7.29.7",
+    "@babel/preset-env": "^7.29.7"
+  },
+  "dependencies": {
+    "core-js": "^3.49.0"
+  }
+}
